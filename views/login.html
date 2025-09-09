@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Вход</title>
+    <link rel="stylesheet" href="join.css">
+</head>
+<body>
+    <form action="/login" method="POST">
+        <h1>Вход</h1>
+        <p><input name="username" placeholder="Логин" required></p>
+        <p><input name="password" placeholder="Пароль" type="password" id="password" required></p>
+        <p>
+            <button type="submit" id="bt" class="submit-btn">Войти</button>
+            <a href="/register" class="reg-link">Регистрация</a>
+        </p>
+        <p id="tx">Нажимая на "Войти", Вы принимаете Пользовательское соглашение</p>
+    </form>
+</body>
+</html>

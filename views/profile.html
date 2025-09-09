@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Профиль</title>
+    <link rel="stylesheet" href="join.css">
+</head>
+<body>
+    <div class="profile-container">
+        <h1 class="profile-title">Добро пожаловать!</h1>
+        <p class="profile-info" id="username-display">Пользователь: </p>
+        <p class="profile-info" id="email-display">Email: </p>
+        <a href="/logout" class="logout-btn">Выйти</a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const username = localStorage.getItem('username') || 'Пользователь';
+            const email = localStorage.getItem('email') || '';
+            
+            document.getElementById('username-display').textContent = 'Пользователь: ' + username;
+            document.getElementById('email-display').textContent = 'Email: ' + email;
+        });
+    </script>
+</body>
+</html>

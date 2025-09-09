@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="join.css">
+    <script src="reg.js"></script>
+</head>
+<body>
+    <form id="registrationForm" action="/register" method="POST" style="height: 85vh;">
+        <h1>Регистрация</h1>
+        <p><input name="username" placeholder="Логин" required></p>
+        <p><input type="email" name="email" placeholder="Электронная почта" id="email" required></p>
+        <p><input type="password" name="password" id="password" placeholder="Пароль" required></p>
+        <p><input type="password" name="confirmPassword" id="confirmPassword" placeholder="Повторите пароль" required></p>
+        <p><input type="submit" value="Зарегистрироваться" id="rg"></p>
+        <p id="tx">Нажимая на "Регистрация", Вы принимаете Пользовательское соглашение</p>
+    </form>
+</body>
+</html>
